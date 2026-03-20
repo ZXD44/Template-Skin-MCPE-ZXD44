@@ -1,0 +1,39 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Nia Head Pack BP",
+    "description": "© 2026 ZirconX. All Rights Reserved.",
+    "uuid": "d56c0282-a8f1-406e-acb3-cf9e1c6d3478",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      60
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e040b236-a5e0-4c94-95e5-27b47ad01c9a",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2c498156-952a-4706-a656-08de6a8f79c1",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

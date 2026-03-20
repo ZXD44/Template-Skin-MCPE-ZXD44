@@ -1,0 +1,146 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.nia_head_2",
+        "texture_width": 64.0,
+        "texture_height": 64.0,
+        "visible_bounds_height": 3.5,
+        "visible_bounds_offset": [
+          0.0,
+          1.25,
+          0.0
+        ],
+        "visible_bounds_width": 2.0
+      },
+      "bones": [
+        {
+          "name": "Head",
+          "pivot": [
+            0,
+            24,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                24,
+                -4
+              ],
+              "size": [
+                8,
+                8,
+                8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -4,
+                21,
+                -4
+              ],
+              "size": [
+                8,
+                11,
+                8
+              ],
+              "inflate": 0.5,
+              "uv": [
+                32,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                11,
+                4.6
+              ],
+              "size": [
+                14,
+                18,
+                0
+              ],
+              "uv": [
+                29,
+                32
+              ]
+            },
+            {
+              "origin": [
+                -5,
+                9,
+                -1
+              ],
+              "size": [
+                10,
+                15,
+                0
+              ],
+              "pivot": [
+                0,
+                22,
+                -2
+              ],
+              "rotation": [
+                0,
+                177.5,
+                0
+              ],
+              "uv": [
+                9,
+                36
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Body",
+          "pivot": [
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "name": "RightArm",
+          "pivot": [
+            -5,
+            22,
+            0
+          ]
+        },
+        {
+          "name": "LeftArm",
+          "pivot": [
+            5,
+            22,
+            0
+          ]
+        },
+        {
+          "name": "RightLeg",
+          "pivot": [
+            -1.9,
+            12,
+            0
+          ]
+        },
+        {
+          "name": "LeftLeg",
+          "pivot": [
+            1.9,
+            12,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}
